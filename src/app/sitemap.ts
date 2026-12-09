@@ -1,11 +1,14 @@
 import type { MetadataRoute } from "next";
 import { nav, site } from "@/lib/site";
 
+// 홈페이지 내용을 크게 고쳤을 때만 이 날짜를 바꿔 주세요.
+// (열 때마다 오늘 날짜로 바뀌면 검색엔진이 수정 날짜를 믿지 않습니다)
+const lastModified = "2026-12-09";
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date();
   return [
-    { url: site.url, lastModified: now, changeFrequency: "weekly", priority: 1 },
-    ...nav.map((n) => ({ url: `${site.url}${n.href}`, lastModified: now, changeFrequency: "monthly" as const, priority: 0.8 })),
-    { url: `${site.url}/privacy`, lastModified: now, changeFrequency: "yearly", priority: 0.2 },
+    { url: site.url, lastModified, changeFrequency: "weekly", priority: 1 },
+    ...nav.map((n) => ({ url: `${site.url}${n.href}`, lastModified, changeFrequency: "monthly" as const, priority: 0.8 })),
+    { url: `${site.url}/privacy`, lastModified, changeFrequency: "yearly", priority: 0.2 },
   ];
 }
