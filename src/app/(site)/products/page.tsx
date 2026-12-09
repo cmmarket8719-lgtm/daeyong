@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { JsonLd, breadcrumbJsonLd, pageMeta } from "@/lib/seo";
-import { ContactBand, PageHero } from "@/components/ui";
+import Link from "next/link";
+import { ContactBand, Container, PageHero } from "@/components/ui";
+import { productPages } from "@/lib/productPages";
 import Products from "@/components/sections/Products";
 import Logistics from "@/components/sections/Logistics";
 
@@ -24,6 +26,23 @@ export default function ProductsPage() {
           { href: "#delivery", label: "물류·배송" },
         ]}
       />
+      <section aria-label="품목별 안내" className="border-b border-line bg-paper">
+        <Container className="py-8">
+          <p className="font-black">품목별로 자세히 보기</p>
+          <ul className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-4 sm:gap-3">
+            {productPages.map((p) => (
+              <li key={p.slug}>
+                <Link
+                  href={`/products/${p.slug}`}
+                  className="flex items-center justify-between rounded-lg bg-white px-4 py-3.5 text-[15px] font-bold ring-1 ring-line transition hover:text-blue hover:ring-blue"
+                >
+                  {p.name} <span aria-hidden>→</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </Container>
+      </section>
       <Products />
       <Logistics />
       <ContactBand title="찾는 상품이 있는지 먼저 물어보셔도 돼요" />
