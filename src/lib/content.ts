@@ -422,6 +422,7 @@ export const faqs = [
 /* ───────── 블로그 ───────── */
 
 export const blogPosts = [
+  { title: "회사 사무용품 예산관리, 부서별로 새는 돈 막는 3가지 방법", date: "2026.12", href: "https://blog.naver.com/dyoffice82/224510053600" },
   { title: "기업 사무용품 구매관리, 견적부터 내부 보고자료까지", date: "2026.10", href: "https://blog.naver.com/dyoffice82/224451279077" },
   { title: "오피스디포 PB상품, 정말 비쌀까? 건전지·OPP테이프 실제 비교", date: "2026.09", href: "https://blog.naver.com/dyoffice82/224397523690" },
   { title: "[MRO 도입 사례] 인천 B 제조·도매유통사", date: "2026.02", href: "https://blog.naver.com/dyoffice82/224182902317" },
