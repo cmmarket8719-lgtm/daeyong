@@ -27,4 +27,9 @@
 - [비교견적](https://www.officedepot-b2bmro.co.kr/price): 일반 쇼핑몰 구매가와 MRO 제안가 비교 예시, 견적 진행 절차
 - [도입사례](https://www.officedepot-b2bmro.co.kr/cases): IT기업·제조사·유통사 등 MRO 도입 상담 사례
 - [기업다이어리제작](https://www.officedepot-b2bmro.co.kr/diary): 협력사 디와이오피스가 제작·유통을 전담하는 기업 로고 다이어리 주문 제작
+- [구매 가이드](https://www.officedepot-b2bmro.co.kr/guide): 총무·구매 담당자가 자주 묻는 질문에 대한 정리 글
+  - [MRO 구매대행 비용 절감](https://www.officedepot-b2bmro.co.kr/guide/mro-cost-saving): 같은 규격 비교견적 예시, 절감 폭이 커지는 품목과 회사
+  - [사무용품 구매관리 방법](https://www.officedepot-b2bmro.co.kr/guide/office-supplies-management): 구매처 통합, 부서별 계정·승인·예산, 월 1회 정산
+  - [탕비실 정기 납품](https://www.officedepot-b2bmro.co.kr/guide/pantry-regular-supply): 커피·생수·간식·화장지 정기 주문, 탕비 예산, 배송
+  - [복사용지·토너 견적 받는 법](https://www.officedepot-b2bmro.co.kr/guide/paper-toner-quote): 준비할 것, 같은 규격 비교 방법, 정기 주문
 - [견적·상담 문의](https://www.officedepot-b2bmro.co.kr/contact): 견적 의뢰 양식, 진행 순서, 자주 묻는 질문

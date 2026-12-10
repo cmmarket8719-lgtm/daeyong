@@ -44,6 +44,9 @@ export default function Footer() {
               {n.label}
             </Link>
           ))}
+          <Link href="/guide" className="hover:text-blue">
+            구매 가이드
+          </Link>
           <Link href="/privacy" className="hover:text-blue">
             개인정보처리방침
           </Link>

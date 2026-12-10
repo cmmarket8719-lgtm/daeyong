@@ -6,6 +6,7 @@ import { CheckIcon } from "@/components/icons";
 import { JsonLd, pageMeta } from "@/lib/seo";
 import { categories, priceCompare } from "@/lib/content";
 import { getProductPage, productPages } from "@/lib/productPages";
+import { guides } from "@/lib/guides";
 import { site } from "@/lib/site";
 
 export function generateStaticParams() {
@@ -28,6 +29,7 @@ export default async function ProductCategoryPage({ params }: { params: Promise<
   const total = cats.reduce((sum, c) => sum + c.count, 0);
   const rows = priceCompare.rows.filter((r) => page.compareCats.includes(r.cat));
   const others = productPages.filter((p) => p.slug !== page.slug);
+  const guide = guides.find((g) => g.related.some((r) => r.href === `/products/${page.slug}`));
   const url = `${site.url}/products/${page.slug}`;
 
   const jsonLd = [
@@ -224,6 +226,14 @@ export default async function ProductCategoryPage({ params }: { params: Promise<
             </Link>
             을 보세요.
           </p>
+          {guide && (
+            <p className="mt-2 text-[15px] text-muted">
+              구매 가이드:{" "}
+              <Link href={`/guide/${guide.slug}`} className="font-bold text-blue hover:underline">
+                {guide.question}
+              </Link>
+            </p>
+          )}
         </Container>
       </section>
 
