@@ -20,7 +20,7 @@ export function pageMeta({
     title,
     description,
     keywords: [...keywords, ...site.keywords],
-    alternates: { canonical: path },
+    alternates: { canonical: path, types: { "application/rss+xml": "/rss.xml" } },
     openGraph: {
       title: `${title} | ${SITE_NAME}`,
       description,

@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   keywords: [...site.keywords],
   authors: [{ name: site.managerName, url: site.blogUrl }],
   category: "business",
-  alternates: { canonical: "/" },
+  alternates: { canonical: "/", types: { "application/rss+xml": "/rss.xml" } },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 } },
   openGraph: {
     title: site.title,
