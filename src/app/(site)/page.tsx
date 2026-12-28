@@ -125,6 +125,68 @@ export default function Home() {
         </div>
       </section>
 
+      {/* 담당자 인사 */}
+      <section className="bg-blue-soft pt-16 pb-16 sm:pt-20 xl:pb-0">
+        <div className="mx-auto grid max-w-6xl gap-10 px-4 sm:px-6 xl:grid-cols-[1fr_300px_372px] xl:gap-8">
+          <div className="xl:self-center xl:pb-20">
+            <h2 className="text-[26px] font-black leading-snug tracking-tight sm:text-[32px]">
+              견적만 받아 보셔도 괜찮습니다
+            </h2>
+            <div className="mt-6 space-y-4 text-[17px] leading-[1.85] text-ink/85">
+              <p>안녕하세요, 오피스디포에서 기업 구매를 맡고 있는 김대용입니다.</p>
+              <p>
+                상담하다 보면 가장 많이 듣는 말이 “바꾸고는 싶은데 보고서 만들 시간이 없다”입니다. 그래서 견적서만 드리지
+                않고, 위에 올릴 도입 기안이랑 몇 개 부서만 먼저 써 보는 시범 운영안까지 같이 만들어 드려요.
+              </p>
+              <p>
+                최근 몇 달 치 구매 내역이나 장바구니 캡처만 보내 주시면 됩니다. 비교해 보시고 아니다 싶으면 그걸로
+                끝이에요.
+              </p>
+            </div>
+            <p className="mt-6 font-pen text-[34px] leading-none text-navy">김대용 드림</p>
+          </div>
+
+          {/* 담당자 사진 (배경을 지운 상반신). 아래쪽 선에 맞춰 앉히고 이름표를 겹칩니다 */}
+          <div className="relative mx-auto w-[260px] border-b border-blue/20 xl:w-[300px] xl:self-end xl:border-b-0">
+            <div aria-hidden className="absolute inset-x-0 bottom-0 top-[22%] rounded-t-full bg-blue/15" />
+            <Image
+              src="/photos/manager-kim-daeyong-upper.webp"
+              alt="오피스디포 기업 MRO 담당 김대용"
+              width={378}
+              height={602}
+              sizes="300px"
+              className="relative mx-auto h-auto w-[90%]"
+            />
+            <p className="absolute inset-x-6 bottom-4 rounded-md bg-white px-4 py-2.5 text-center shadow-md">
+              <span className="block text-[13px] text-muted">오피스디포 기업 MRO 담당</span>
+              <span className="block text-lg font-black leading-tight text-navy">김대용</span>
+            </p>
+          </div>
+
+          <div className="xl:mb-20 xl:self-center rounded-lg bg-white p-6 shadow-sm ring-1 ring-line sm:p-8">
+            <p className="text-sm font-bold text-muted">담당자 직통</p>
+            <a href={site.phoneHref} className="mt-1 flex items-center gap-2 text-3xl font-black tracking-tight text-blue">
+              <PhoneIcon className="h-7 w-7" />
+              {site.phone}
+            </a>
+            <a href={`mailto:${site.email}`} className="mt-3 flex items-center gap-2 font-bold text-ink hover:text-blue">
+              <MailIcon className="h-5 w-5 text-muted" />
+              {site.email}
+            </a>
+            <hr className="my-6 border-line" />
+            <p className="font-bold">견적 받을 때 이것만 있으면 돼요</p>
+            <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-[15px] text-muted">
+              <li>자주 사는 품목 (거래명세서·엑셀·캡처 아무거나)</li>
+              <li>한 달에 대략 얼마나 사시는지</li>
+              <li>배송 받을 주소, 사업장 수</li>
+            </ol>
+            <Link href="/contact" className="mt-6 flex items-center justify-center gap-2 rounded-md bg-brand py-4 text-lg font-bold text-white transition hover:bg-brand-dark">
+              견적 문의 남기기
+            </Link>
+          </div>
+        </div>
+      </section>
+
       {/* 오피스디포 소개 슬라이드 */}
       <PromoSlider />
 
@@ -152,51 +214,6 @@ export default function Home() {
               </li>
             ))}
           </ol>
-        </div>
-      </section>
-
-      {/* 담당자 인사 */}
-      <section className="bg-blue-soft py-16 sm:py-24">
-        <div className="mx-auto grid max-w-6xl gap-10 px-4 sm:px-6 lg:grid-cols-[1.3fr_1fr] lg:gap-16">
-          <div>
-            <h2 className="text-[26px] font-black leading-snug tracking-tight sm:text-[32px]">
-              견적만 받아 보셔도 괜찮습니다
-            </h2>
-            <div className="mt-6 space-y-4 text-[17px] leading-[1.85] text-ink/85">
-              <p>안녕하세요, 오피스디포에서 기업 구매를 맡고 있는 김대용입니다.</p>
-              <p>
-                상담하다 보면 가장 많이 듣는 말이 “바꾸고는 싶은데 보고서 만들 시간이 없다”입니다. 그래서 견적서만 드리지
-                않고, 위에 올릴 도입 기안이랑 몇 개 부서만 먼저 써 보는 시범 운영안까지 같이 만들어 드려요.
-              </p>
-              <p>
-                최근 몇 달 치 구매 내역이나 장바구니 캡처만 보내 주시면 됩니다. 비교해 보시고 아니다 싶으면 그걸로
-                끝이에요.
-              </p>
-            </div>
-            <p className="mt-6 font-pen text-[34px] leading-none text-navy">김대용 드림</p>
-          </div>
-
-          <div className="self-start rounded-lg bg-white p-6 shadow-sm ring-1 ring-line sm:p-8">
-            <p className="text-sm font-bold text-muted">담당자 직통</p>
-            <a href={site.phoneHref} className="mt-1 flex items-center gap-2 text-3xl font-black tracking-tight text-blue">
-              <PhoneIcon className="h-7 w-7" />
-              {site.phone}
-            </a>
-            <a href={`mailto:${site.email}`} className="mt-3 flex items-center gap-2 font-bold text-ink hover:text-blue">
-              <MailIcon className="h-5 w-5 text-muted" />
-              {site.email}
-            </a>
-            <hr className="my-6 border-line" />
-            <p className="font-bold">견적 받을 때 이것만 있으면 돼요</p>
-            <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-[15px] text-muted">
-              <li>자주 사는 품목 (거래명세서·엑셀·캡처 아무거나)</li>
-              <li>한 달에 대략 얼마나 사시는지</li>
-              <li>배송 받을 주소, 사업장 수</li>
-            </ol>
-            <Link href="/contact" className="mt-6 flex items-center justify-center gap-2 rounded-md bg-brand py-4 text-lg font-bold text-white transition hover:bg-brand-dark">
-              견적 문의 남기기
-            </Link>
-          </div>
         </div>
       </section>
 
