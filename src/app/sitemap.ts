@@ -14,6 +14,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...productPages.map((p) => ({ url: `${site.url}/products/${p.slug}`, lastModified, changeFrequency: "monthly" as const, priority: 0.7 })),
     { url: `${site.url}/guide`, lastModified, changeFrequency: "weekly", priority: 0.7 },
     ...guides.map((g) => ({ url: `${site.url}/guide/${g.slug}`, lastModified: g.date, changeFrequency: "monthly" as const, priority: 0.6 })),
-    { url: `${site.url}/privacy`, lastModified, changeFrequency: "yearly", priority: 0.2 },
   ];
 }

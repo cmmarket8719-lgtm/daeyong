@@ -7,6 +7,8 @@ export const metadata: Metadata = {
   title: `개인정보처리방침 | ${site.title}`,
   description: `${site.agentName} 개인정보처리방침`,
   alternates: { canonical: "/privacy" },
+  // 법적 안내문이라 홈페이지에서는 열리되 검색 결과에는 나오지 않게 합니다.
+  robots: { index: false, follow: true },
 };
 
 const EFFECTIVE_DATE = "2026년 11월 12일";
