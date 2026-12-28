@@ -422,6 +422,7 @@ export const faqs = [
 /* ───────── 블로그 ───────── */
 
 export const blogPosts = [
+  { title: "새해 첫 출근 전에 총무팀이 챙길 사무실 체크리스트", date: "2026.12", href: "https://blog.naver.com/dyoffice82/224533585718" },
   { title: "2027 기업 다이어리, 지금 주문해도 늦지 않을까?", date: "2026.12", href: "https://blog.naver.com/dyoffice82/224526163660" },
   { title: "연말에 남은 사무용품 예산, 이렇게 쓰면 내년이 편해요", date: "2026.12", href: "https://blog.naver.com/dyoffice82/224515788233" },
   { title: "회사 사무용품 예산관리, 부서별로 새는 돈 막는 3가지 방법", date: "2026.12", href: "https://blog.naver.com/dyoffice82/224510053600" },
