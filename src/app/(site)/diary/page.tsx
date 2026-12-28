@@ -60,13 +60,10 @@ const diaryJsonLd = [
     itemListElement: diaryLines.flatMap((l) => l.models).map((m, i) => ({
       "@type": "ListItem",
       position: i + 1,
-      item: {
-        "@type": "Product",
-        name: `${m.code} ${m.name}`,
-        brand: { "@type": "Brand", name: "디와이오피스" },
-        image: `${site.url}${m.image}`,
-        description: `${m.point}. 표지 ${m.cover}, 내지 ${m.inner}, ${m.format}.`,
-      },
+      // Product로 표시하면 구글이 가격·후기를 요구합니다. 가격은 견적으로만 안내하므로 일반 목록으로 둡니다.
+      name: `${m.code} ${m.name}`,
+      image: `${site.url}${m.image}`,
+      description: `${m.point}. 표지 ${m.cover}, 내지 ${m.inner}, ${m.format}.`,
     })),
   },
   {
