@@ -26,7 +26,7 @@ export default function DiaryCaseGallery({ item }: { item: DiaryCase }) {
               aria-pressed={n === i}
               className={`relative h-14 w-14 shrink-0 overflow-hidden rounded ${n === i ? "ring-2 ring-brand" : "opacity-70 hover:opacity-100"}`}
             >
-              <Image src={p} alt="" fill sizes="56px" className="object-cover" />
+              <Image src={p} alt={caption(n)} fill sizes="56px" className="object-cover" />
             </button>
           ))}
         </div>

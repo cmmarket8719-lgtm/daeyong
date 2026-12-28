@@ -37,6 +37,19 @@ export function Note({ children, className = "" }: { children: ReactNode; classN
   return <span className={`font-pen text-[22px] leading-tight text-brand ${className}`}>{children}</span>;
 }
 
+/** 상단 배경 사진 설명 (네이버·구글이 읽는 alt). 새 사진을 쓰면 한 줄 추가해 주세요. */
+const heroAlt: Record<string, string> = {
+  "/photos/logistics-center.webp": "오피스디포 물류센터 전경",
+  "/photos/warehouse.webp": "오피스디포 물류센터 랙과 재고",
+  "/photos/fleet.webp": "오피스디포 배송 차량",
+  "/photos/callcenter.webp": "오피스디포 고객지원팀 사무실",
+  "/photos/packing.webp": "에어백 완충재로 포장한 배송 상자",
+  "/photos/store-inside.webp": "오피스디포 직영점 매장 내부",
+  "/photos/store-inside2.webp": "오피스디포 직영점 사무용품 진열대",
+  "/photos/mall-main.webp": "고객사 맞춤 MRO몰 화면 예시",
+  "/diary/hero.webp": "색깔별 2027 기업 다이어리를 들고 있는 모습",
+};
+
 /** 서브페이지 상단 비주얼 */
 export function PageHero({
   title,
@@ -52,7 +65,7 @@ export function PageHero({
   return (
     <>
       <section className="relative overflow-hidden bg-navy text-white">
-        <Image src={image} alt="" fill preload sizes="100vw" className="object-cover opacity-35" />
+        <Image src={image} alt={heroAlt[image] ?? title} fill preload sizes="100vw" className="object-cover opacity-35" />
         <div className="relative mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20">
           <p className="text-sm text-white/70">
             <Link href="/" className="hover:text-white">
